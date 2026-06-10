@@ -1,0 +1,6 @@
+if SHIELD_TEST30
+
+config ZMK_KEYBOARD_NAME
+    default "Test30"
+
+endif

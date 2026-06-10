@@ -1,0 +1,6 @@
+if SHIELD_TEST30_ROW23SWAP
+
+config ZMK_KEYBOARD_NAME
+    default "T30R23"
+
+endif

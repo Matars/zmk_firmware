@@ -1,0 +1,9 @@
+build/
+.venv/
+.west/
+modules/
+optional/
+zephyr/
+zmk/
+*.uf2
+

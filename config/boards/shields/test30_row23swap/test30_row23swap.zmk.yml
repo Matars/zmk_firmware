@@ -1,0 +1,7 @@
+file_format: "1"
+id: test30_row23swap
+name: Test30 Row23Swap
+type: shield
+requires: [pro_micro]
+features:
+  - keys
